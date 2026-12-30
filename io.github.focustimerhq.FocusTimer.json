@@ -94,8 +94,8 @@
         {
           "type": "git",
           "url": "https://github.com/focustimerhq/FocusTimer.git",
-          "tag": "1.1.7",
-          "commit": "0877db0b349a486b004b26d883ac13794037b947"
+          "tag": "1.1.8",
+          "commit": "8d51d2b2ce83332e5da901128243231d4d22a666"
         }
       ]
     }
